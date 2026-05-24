@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spens — Modern Client Reporting for Creative & Production Agencies</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Generate beautiful monthly client reports automatically. Spens lets creative agencies log design work, compile assets, and create AI summaries instantly. Proving your recurring value has never been easier.">
+  <meta name="keywords" content="client reporting, creative agency tool, production agency reports, design portfolio summary, client value retention, recurring agency reports, auto monthly reports">
+  <meta name="author" content="Spens">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 fill=%22%232EC4B6%22/><circle cx=%2250%22 cy=%2250%22 r=%2215%22 fill=%22%230A0A18%22/></svg>">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styling Link -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Ambient Glowing Orbs -->
+  <div class="glowing-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#home" class="logo" id="nav-logo">
+        <div class="logo-dot"></div>
+        Spens<span>.</span>
+      </a>
+      
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#who-its-for" class="nav-link">Who It's For</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <div class="nav-cta">
+          <a href="#pricing" class="btn btn-secondary btn-sm">Login</a>
+          <a href="#early-access" class="btn btn-primary btn-sm">Try Spens Free</a>
+        </div>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section section" id="home">
+    <div class="container">
+      <div class="hero-layout">
+        
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-sparkles"></i> AI-Powered Client Reporting
+          </div>
+          <h1 class="hero-title">Show Your Clients What You've Built — <span>Every Month.</span></h1>
+          <p class="hero-desc">Spens lets small creative and production agencies log daily design assets, auto-generate stunning AI-crafted reports, and effortlessly prove their recurring value without the administrative headache.</p>
+          
+          <div class="hero-buttons">
+            <a href="#early-access" class="btn btn-primary">Get Early Access <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h4>10x</h4>
+              <p>Faster Report Creation</p>
+            </div>
+            <div class="stat-item">
+              <h4>97%</h4>
+              <p>Client Satisfaction</p>
+            </div>
+            <div class="stat-item">
+              <h4>0%</h4>
+              <p>Coding Needed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-mockup-wrapper">
+          <div class="glow-glow"></div>
+          
+          <!-- Interactive Simulator App -->
+          <div class="simulator-window">
+            
+            <div class="sim-titlebar">
+              <div class="sim-dots">
+                <span class="sim-dot red"></span>
+                <span class="sim-dot yellow"></span>
+                <span class="sim-dot green"></span>
+              </div>
+              <div class="sim-title"><i class="fa-solid fa-folder-open"></i> client-portal // Acme Corp</div>
+              <div class="sim-badge">Interactive Demo</div>
+            </div>
+            
+            <div class="sim-body">
+              <!-- Left panel: Log Work -->
+              <div class="sim-panel-left">
+                <div class="panel-header">Log Monthly Creative Assets</div>
+                
+                <div class="asset-selection-grid">
+                  <div class="asset-card-btn active" data-asset="social" data-name="Social Media Ad Campaign" data-desc="Designed and optimized 4 social feed banners emphasizing dynamic spacing, cohesive branding, and high contrast typography.">
+                    <i class="fa-solid fa-share-nodes"></i>
+                    <span>Social Posts</span>
+                  </div>
+                  <div class="asset-card-btn" data-asset="flyer" data-name="Promotional Sales Flyer" data-desc="Created double-sided product highlight sheets. Leveraged structured visual hierarchy and geometric grid layouts to improve scan readability.">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <span>Print Flyer</span>
+                  </div>
+                  <div class="asset-card-btn" data-asset="banner" data-name="Web Event Header" data-desc="Crafted high-fidelity dynamic landscape banner assets for homepage landing slots, matching strict responsive scale specifications.">
+                    <i class="fa-solid fa-image"></i>
+                    <span>Web Banner</span>
+                  </div>
+                  <div class="asset-card-btn" data-asset="sign" data-name="Outdoor Cafe Door Sign" data-desc="Rendered stylized commercial window signages using rustic retro typographic vector blocks to enhance local foot traffic conversion.">
+                    <i class="fa-solid fa-door-open"></i>
+                    <span>Door Sign</span>
+                  </div>
+                </div>
+
+                <div class="logged-assets-box">
+                  <div class="panel-header" style="margin-top: 10px;">Assets in This Report</div>
+                  <div id="sim-log-list">
+                    <!-- Dynamic logs go here via JS -->
+                  </div>
+                </div>
+
+                <div class="generator-status" id="sim-status-box" style="display: none;">
+                  <span class="spinner"></span>
+                  <span id="sim-status-text">AI is synthesizing report value...</span>
+                </div>
+              </div>
+              
+              <!-- Right panel: Live Generated Report -->
+              <div class="sim-panel-right">
+                <div class="report-frame">
+                  <div class="ai-sparkle-glow" id="ai-glow-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Formatted</div>
+                  
+                  <div class="report-header">
+                    <div class="report-logo">
+                      <div class="report-logo-dot"></div>
+                      Spens Report
+                    </div>
+                    <div class="report-meta">
+                      <div>CLIENT: Acme Corp</div>
+                      <div>MONTH: May 2026</div>
+                    </div>
+                  </div>
+
+                  <div class="report-title-txt" id="report-main-title">Creative Deliverables Summary</div>
+                  
+                  <div class="report-overview">
+                    <div class="report-overview-title">Monthly Value Executive Summary</div>
+                    <div class="report-overview-text" id="report-overview-paragraph">
+                      Acme Corp's brand footprint was broadened with deliberate visual touches. Through specialized formatting, these creative assets actively boost client trust and brand authority.
+                    </div>
+                  </div>
+
+                  <div class="report-works-list" id="report-works-list">
+                    <!-- Dynamic report work cards go here via JS -->
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+
+            <div class="sim-footer-bar">
+              <span class="sim-helper-text">
+                <i class="fa-solid fa-circle-info"></i> Click items above to watch the AI auto-generate.
+              </span>
+              <a href="#early-access" class="btn btn-primary btn-sm" style="font-size: 0.65rem; padding: 6px 14px;">Export Report <i class="fa-solid fa-file-pdf"></i></a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Simplifying Client Retention</span>
+        <h2 class="section-title">Keep Clients Happy In 3 Steps</h2>
+        <p class="section-subtitle">No complicated workflows. Just log what you build, and let Spens do the heavy lifting to prove your monthly worth.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-number">01</span>
+          <div class="step-icon-box">
+            <i class="fa-solid fa-camera"></i>
+          </div>
+          <h3>1. Log Your Design Work</h3>
+          <p>Quickly upload images of banners, brochures, or window signs. Type a one-line description of the deliverable.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">02</span>
+          <div class="step-icon-box">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3>2. AI Synthesizes the Report</h3>
+          <p>Our custom AI analyzes your logged work, automatically building beautiful, professional agency-grade descriptions explaining the strategic choice.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">03</span>
+          <div class="step-icon-box">
+            <i class="fa-solid fa-paper-plane"></i>
+          </div>
+          <h3>3. Automated Client Delivery</h3>
+          <p>Send the finished report as a premium web link or highly polished PDF, directly inside your clients' inbox automatically.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Engineered For Creatives</span>
+        <h2 class="section-title">Features Made for Visual Agencies</h2>
+        <p class="section-subtitle">Everything you need to prove your agency's value, simplify monthly updates, and avoid awkward billing conversations.</p>
+      </div>
+
+      <div class="features-grid">
+        
+        <div class="feature-card col-span-2">
+          <div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+            </div>
+            <h3>Upload Images & Descriptions</h3>
+            <p>Log physical print work or digital campaigns easily. Simply drop in your JPG/PNG files, write what you did, and Spens organizes everything systematically by date, client, and deliverable type.</p>
+          </div>
+          <div class="feature-mockup-mini">
+            <div class="mini-client-row">
+              <div class="mini-client-info">
+                <i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i>
+                <span>social_banner_final.png</span>
+              </div>
+              <span class="mini-client-badge">Social Post</span>
+            </div>
+            <div class="mini-client-row">
+              <div class="mini-client-info">
+                <i class="fa-solid fa-circle-check" style="color: var(--accent-teal);"></i>
+                <span>cafe_window_decal_mock.jpg</span>
+              </div>
+              <span class="mini-client-badge">Door Sign</span>
+            </div>
+            <div class="mini-client-row" style="opacity: 0.5;">
+              <div class="mini-client-info">
+                <i class="fa-solid fa-image"></i>
+                <span>billboard_rev3.pdf</span>
+              </div>
+              <span class="mini-client-badge" style="background: rgba(255,255,255,0.05); color: var(--text-muted);">Print Item</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3>AI-Generated Value Copy</h3>
+          <p>Don't just list tasks. Spens AI automatically structures professional, impactful narratives explaining the marketing logic, typographic harmony, and visual impact of your designs.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-cubes"></i>
+          </div>
+          <h3>Client & Month Organization</h3>
+          <p>Organize creative outputs smoothly. Access simple monthly dashboards for every client in your roster. Jump backwards in time to retrieve historic assets, past PDFs, and year-over-year growth reports.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-file-pdf"></i>
+          </div>
+          <h3>One-Click Export & Share</h3>
+          <p>Download client updates instantly as agency-branded PDFs. Alternatively, generate premium web-sharing links that allow clients to view, review, and comment on deliverables interactively.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-envelope-open-text"></i>
+          </div>
+          <h3>Direct Auto-Email Delivery</h3>
+          <p>Configure automated workflows that dispatch structured monthly wrap-up emails on the last day of each month. Your clients receive their reports on autopilot, ensuring absolute transparency.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Who It's For Section -->
+  <section class="section" id="who-its-for">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Perfect Alignment</span>
+        <h2 class="section-title">Built For The Modern Creative Team</h2>
+        <p class="section-subtitle">Whether you're printing signs locally or running global ad sets, Spens clarifies your ongoing hard work.</p>
+      </div>
+
+      <div class="showcase-wrapper">
+        
+        <div class="showcase-tabs-list">
+          <button class="showcase-tab-btn active" data-tab="creative">
+            <div class="showcase-tab-btn-icon"><i class="fa-solid fa-palette"></i></div>
+            <div>
+              <div class="showcase-tab-btn-title">Creative Agencies</div>
+              <div class="showcase-tab-btn-desc">Streamline reporting for design squads</div>
+            </div>
+          </button>
+
+          <button class="showcase-tab-btn" data-tab="production">
+            <div class="showcase-tab-btn-icon"><i class="fa-solid fa-print"></i></div>
+            <div>
+              <div class="showcase-tab-btn-title">Production Houses</div>
+              <div class="showcase-tab-btn-desc">Show off print materials and installations</div>
+            </div>
+          </button>
+
+          <button class="showcase-tab-btn" data-tab="freelance">
+            <div class="showcase-tab-btn-icon"><i class="fa-solid fa-user-ninja"></i></div>
+            <div>
+              <div class="showcase-tab-btn-title">Freelance Designers</div>
+              <div class="showcase-tab-btn-desc">Professionalize communication & scale rates</div>
+            </div>
+          </button>
+
+          <button class="showcase-tab-btn" data-tab="studios">
+            <div class="showcase-tab-btn-icon"><i class="fa-solid fa-bullhorn"></i></div>
+            <div>
+              <div class="showcase-tab-btn-title">Marketing Studios</div>
+              <div class="showcase-tab-btn-desc">Correlate dynamic visuals with campaign success</div>
+            </div>
+          </button>
+        </div>
+
+        <div class="showcase-display">
+          
+          <div class="showcase-content-panel active" id="tab-creative">
+            <h3 class="showcase-heading">Proving Design Value Without the Stress</h3>
+            <p class="showcase-text">Small design agencies build dozens of assets a month—social graphics, branding decks, newsletters, infographics. To your client, it just looks like 'a few images'. Spens translates this artistic production into strategic achievements, proving why your retainers are worth every single penny.</p>
+            <div class="showcase-features-list">
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Automated portfolio organization saves 8 hours of admin time per client monthly.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Keeps design retainers safe during budget reviews.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Visual reporting helps explain complex layout design decisions effortlessly.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-content-panel" id="tab-production">
+            <h3 class="showcase-heading">Demonstrating Real-World Craftsmanship</h3>
+            <p class="showcase-text">When your agency manufactures physical items—door signs, banners, shop front signages, vehicle wraps—it's vital to show the installed product. Log installation photos in Spens, so remote decision-makers see your physical craftsmanship on display.</p>
+            <div class="showcase-features-list">
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Perfect for recording physical vinyl signages, cafe decals, and large billboard scales.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Log before/after comparisons with simple side-by-side uploads.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Helps non-local managers verify regional office fit-outs instantly.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-content-panel" id="tab-freelance">
+            <h3 class="showcase-heading">Look Like an Agency, Charge Like One</h3>
+            <p class="showcase-text">Freelance designers struggle with client communication. Elevate your standing. Instead of a messy Google Drive folder link, send a stunning monthly report that summarizes your hard work, justifying your monthly invoices and opening doors for rate increases.</p>
+            <div class="showcase-features-list">
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Look extremely professional with branded report links.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Auto-creates a visual work portfolio over the course of the contract.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Stops scope-creep by explicitly showing how many deliverables were requested.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-content-panel" id="tab-studios">
+            <h3 class="showcase-heading">Visuals Meet Marketing Performance</h3>
+            <p class="showcase-text">Connect the dots for clients. Don't just show click-through graphs; show the exact creative visuals that generated those leads. Spens merges your marketing agency results with the creative layouts, making your reviews clear, impactful, and visual.</p>
+            <div class="showcase-features-list">
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Aligns ad creative assets directly beside performance insights.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Enables swift asset performance reporting during monthly stakeholder calls.</span>
+              </div>
+              <div class="showcase-feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Keeps marketing directors visually aligned on modern brand assets.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-card">
+        
+        <div class="about-details">
+          <span class="section-tag" style="background: rgba(46, 196, 182, 0.15);">Our Origin</span>
+          <h3>Made By Agency Owners, For Agency Owners.</h3>
+          <p>We ran a boutique creative and production agency for five years. We absolutely loved designing flyers, printing car wraps, and formulating digital banners. What we absolutely hated was the end-of-month client report.</p>
+          <p>We spent hours searching through Slack chats and shared drives just to prove to clients why they were paying our monthly retainer. It was tedious and exhausting.</p>
+          <p>We built Spens to solve our own problem. It's the simple reporting companion we always wished existed.</p>
+          
+          <div class="about-quote">
+            <div class="about-quote-text">"Before Spens, client check-ins were a source of stress. Now, we demonstrate value on autopilot in five minutes."</div>
+            <div class="about-quote-author">— The Founders of Spens</div>
+          </div>
+        </div>
+
+        <div class="about-graphics">
+          <div class="graphic-item">
+            <i class="fa-solid fa-hourglass-half"></i>
+            <span class="graphic-title">16+ Hours Saved</span>
+            <span class="graphic-desc">Eliminate manual PDF deck generation and drive links compiling every single month.</span>
+          </div>
+
+          <div class="graphic-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span class="graphic-title">Retainer Protection</span>
+            <span class="graphic-desc">Help agency clients visually track historical progression and maintain budgets.</span>
+          </div>
+
+          <div class="graphic-item">
+            <i class="fa-solid fa-feather-pointed"></i>
+            <span class="graphic-title">Pure Simplicity</span>
+            <span class="graphic-desc">No complicated project trackers or complex Gantt charts. Just quick, seamless visual logs.</span>
+          </div>
+
+          <div class="graphic-item">
+            <i class="fa-solid fa-brain"></i>
+            <span class="graphic-title">AI Value Context</span>
+            <span class="graphic-desc">Automated professional copywriting helps synthesize tech goals for non-technical stakeholders.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Flexible Subscriptions</span>
+        <h2 class="section-title">Simple Plans For Every Stage</h2>
+        <p class="section-subtitle">Keep client reporting streamlined and transparent. Choose a tier that fits your roster perfectly.</p>
+      </div>
+
+      <div class="pricing-toggle-box">
+        <span class="toggle-label active" id="billing-monthly">Monthly</span>
+        <div class="toggle-btn" id="billing-toggle-btn">
+          <div class="toggle-slider"></div>
+        </div>
+        <span class="toggle-label" id="billing-yearly">Yearly <span class="toggle-badge">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+        
+        <!-- Tier 1: Free -->
+        <div class="pricing-card">
+          <div class="pricing-tier-name">Free Starter</div>
+          <div class="pricing-price-box">
+            <span class="pricing-currency">$</span>
+            <span class="pricing-amount" id="price-free">0</span>
+            <span class="pricing-period">/mo</span>
+          </div>
+          <p class="pricing-desc">Perfect for single freelance designers validating their value with initial retainer clients.</p>
+          
+          <div class="pricing-features-box">
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Up to 2 Active Clients</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Log up to 10 assets/mo</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>AI description assistance</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>One-Click Web Share Links</span>
+            </div>
+            <div class="pricing-feature-row unchecked">
+              <i class="fa-solid fa-circle-xmark"></i>
+              <span>Branded PDF Exports</span>
+            </div>
+            <div class="pricing-feature-row unchecked">
+              <i class="fa-solid fa-circle-xmark"></i>
+              <span>Automated Client Emails</span>
+            </div>
+          </div>
+          
+          <a href="#early-access" class="btn btn-secondary pricing-cta-btn">Start Free</a>
+        </div>
+
+        <!-- Tier 2: Pro (Highlighted) -->
+        <div class="pricing-card premium-tier">
+          <div class="premium-badge">Most Popular</div>
+          <div class="pricing-tier-name" style="color: var(--accent-teal);">Agency Pro</div>
+          <div class="pricing-price-box">
+            <span class="pricing-currency">$</span>
+            <span class="pricing-amount" id="price-pro">29</span>
+            <span class="pricing-period">/mo</span>
+          </div>
+          <p class="pricing-desc">Tailored for small creative boutique shops and regional production companies.</p>
+          
+          <div class="pricing-features-box">
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span><strong>Up to 15 Active Clients</strong></span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Unlimited Asset Logging</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Enhanced AI copywriting context</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Custom Brand PDF Exports</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Automated Client Emails</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Team Collaboration (3 members)</span>
+            </div>
+          </div>
+          
+          <a href="#early-access" class="btn btn-primary pricing-cta-btn">Start 14-Day Free Trial</a>
+        </div>
+
+        <!-- Tier 3: Agency -->
+        <div class="pricing-card">
+          <div class="pricing-tier-name">Agency Growth</div>
+          <div class="pricing-price-box">
+            <span class="pricing-currency">$</span>
+            <span class="pricing-amount" id="price-agency">79</span>
+            <span class="pricing-period">/mo</span>
+          </div>
+          <p class="pricing-desc">Designed for scaling studios requiring unified operations and bulk client controls.</p>
+          
+          <div class="pricing-features-box">
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span><strong>Unlimited Active Clients</strong></span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Unlimited Asset Logging</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Dedicated Custom-Tuned AI model</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Whitelabeling (Remove Spens logo)</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Client Domain Portals (reports.yourdomain.com)</span>
+            </div>
+            <div class="pricing-feature-row checked">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>24/7 Priority Support</span>
+            </div>
+          </div>
+          
+          <a href="#early-access" class="btn btn-secondary pricing-cta-btn">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Clear Clarifications</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Got questions? We've got answers. If you need further help, feel free to reach out to us!</p>
+      </div>
+
+      <div class="faq-box">
+        
+        <div class="faq-item">
+          <button class="faq-question-btn" aria-expanded="false">
+            <span class="faq-question-title">Do I need to know coding to use Spens?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              No, absolutely not. Spens is a fully visual, user-friendly SaaS platform built specifically for designers and business owners who want zero coding overhead. You can upload files, write descriptions, and customize reports using a simple drag-and-drop web dashboard.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question-btn" aria-expanded="false">
+            <span class="faq-question-title">Can I use Spens on my phone?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! Spens is optimized for mobile browsers. You can snap a quick photo of an installed shop sign, outdoor banner, or vehicle wrap using your smartphone camera, log into Spens in your phone's browser, and add it to the client's monthly report in seconds while on-site.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question-btn" aria-expanded="false">
+            <span class="faq-question-title">How does the AI generate the report text?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              When you log a design, you provide a basic description (e.g. "Made flyer for new menu"). Our custom AI model translates that into professional, impact-driven description copy (e.g. "Designed dual-sided print collateral utilizing structural typography grids to maximize visual flow and increase conversion of high-intent readers"). It formats all descriptions into a cohesive agency-grade brief.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question-btn" aria-expanded="false">
+            <span class="faq-question-title">How many clients can I manage?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              This depends on the subscription plan you select. The Free Starter tier supports up to 2 clients, which is perfect for new freelancers. The Agency Pro tier lets you manage up to 15 clients, and the Agency Growth plan has absolutely no client limits. You can scale your tier up or down at any time.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question-btn" aria-expanded="false">
+            <span class="faq-question-title">Can I cancel my subscription at any time?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, you can cancel, upgrade, or downgrade your plan directly from your billing profile page. There are no locking contracts or early termination fees. If you cancel, you will maintain access to your premium dashboard until the end of your billing cycle.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / CTA Form Section -->
+  <section class="section" id="early-access">
+    <div class="container">
+      <div class="cta-box">
+        <div class="container-sm">
+          <h2>Ready to Secure Your Retention?</h2>
+          <p>Get early access to Spens and start delivering professional, automated monthly reports. Save hours of manual compilation and keep your creative retainers completely secure.</p>
+          
+          <div class="cta-form-box">
+            <input type="email" class="input-field" placeholder="Enter your business email" id="early-email" required>
+            <button class="btn btn-primary" id="btn-submit-early">Join Early Access</button>
+          </div>
+          <div class="form-notification" id="email-form-notif"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      
+      <div class="footer-top">
+        <div class="footer-column">
+          <a href="#home" class="logo" style="margin-bottom: 20px;">
+            <div class="logo-dot"></div>
+            Spens<span>.</span>
+          </a>
+          <p>Modern monthly reporting tailored for small creative houses and production companies. Stop generating slides, start proving value.</p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>SaaS Product</h4>
+          <ul class="footer-links">
+            <li><a href="#how-it-works" class="footer-link">How It Works</a></li>
+            <li><a href="#features" class="footer-link">Core Features</a></li>
+            <li><a href="#who-its-for" class="footer-link">Who It's For</a></li>
+            <li><a href="#pricing" class="footer-link">Pricing Models</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about" class="footer-link">About Our Team</a></li>
+            <li><a href="#faq" class="footer-link">FAQ Support</a></li>
+            <li><a href="#early-access" class="footer-link">Careers</a></li>
+            <li><a href="#early-access" class="footer-link">Contact Sales</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Subscribe for Insights</h4>
+          <p style="font-size: 0.8rem;">Join our creative operations newsletter for tips on optimizing retainers and workflows.</p>
+          <div style="display: flex; gap: 8px;">
+            <input type="email" class="input-field btn-sm" placeholder="Email address" id="newsletter-email" style="font-size: 0.8rem; padding: 10px 14px;">
+            <button class="btn btn-primary btn-sm" id="btn-submit-newsletter" style="padding: 10px 14px;"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+          <div class="form-notification" id="newsletter-notif" style="margin-top: 8px;"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2025 Spens. All rights reserved. Built with passion for creatives.</div>
+        <div style="display: flex; gap: 24px;">
+          <a href="#early-access" class="footer-link" style="font-size: 0.8rem;">Privacy Policy</a>
+          <a href="#early-access" class="footer-link" style="font-size: 0.8rem;">Terms of Service</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Custom Script Link -->
+  <script src="index.js"></script>
+</body>
+</html>
